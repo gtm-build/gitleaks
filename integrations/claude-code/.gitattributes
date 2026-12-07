@@ -1,0 +1,3 @@
+# A bash script with CRLF line endings does not run, and
+# tests/prove_tests_can_fail.py matches text across line ends in the other files.
+* text=auto eol=lf

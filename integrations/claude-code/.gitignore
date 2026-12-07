@@ -1,0 +1,15 @@
+# Secrets and local settings
+.env
+.env.*
+
+# Logs, databases and caches
+*.log
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Gitleaks reports
+gitleaks-report.*

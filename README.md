@@ -1,3 +1,7 @@
+> **This fork adds a Claude Code hook.** It runs Gitleaks before an AI agent commits or pushes, and stops the command if a key is found. It comes in a bash and a PowerShell version, and both were tested on Windows. See [integrations/claude-code](integrations/claude-code/).
+>
+> Everything else here is the Gitleaks project, unchanged. This addition is not part of Gitleaks, and the Gitleaks maintainers do not support it.
+
 # Gitleaks
 
 ```
